@@ -18,16 +18,16 @@ The main objective is to develop a simple, attractive and user-friendly portfoli
 
 - Home section
 - About Me section
+-Education section
 - Skills section
 - Navigation bar
-- Animations
 - Responsive design (if implemented)
 
 5. Project Structure
 
 - index.html – Main webpage structure
 - style.css – Website styling
-- image/ and images/ – Image resources
+- image/  – Image resources
 - screenshots/ – Website output screenshots
 
 6. Implementation

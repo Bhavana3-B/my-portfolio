@@ -1,0 +1,43 @@
+MY PERSONAL PORTFOLIO WEBSITE
+
+1. Introduction
+
+The Personal Portfolio Website is a frontend web development project created to showcase personal information, technical skills and projects in an organized manner.
+
+2. Project Objective
+
+The main objective is to develop a simple, attractive and user-friendly portfolio website that presents personal details and technical abilities.
+
+3. Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (if used)
+
+4. Project Features
+
+- Home section
+- About Me section
+- Skills section
+- Navigation bar
+- Animations
+- Responsive design (if implemented)
+
+5. Project Structure
+
+- index.html – Main webpage structure
+- style.css – Website styling
+- image/ and images/ – Image resources
+- screenshots/ – Website output screenshots
+
+6. Implementation
+
+HTML is used to create the webpage structure. CSS is used to improve the appearance and layout. JavaScript is used for interactive features, if implemented.
+
+7. Testing
+
+The website is opened in a web browser to check its appearance, navigation and available features.
+
+8. Conclusion
+
+This project helped me understand the fundamentals of frontend web development and gain practical experience in creating a personal portfolio website.

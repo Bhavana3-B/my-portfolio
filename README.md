@@ -25,17 +25,16 @@ Features
 
 - Home section
 - About Me section
+- Education section
 - Skills section
 - Navigation bar
-- Animations
 - Responsive design
 
 Project Structure
 
 - index.html
 - style.css
-- image/
-- images/
+- image1
 
 Conclusion
 
